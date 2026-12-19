@@ -1,0 +1,6 @@
+check,records,detail
+date_unregistration < 0,2678,days before course start
+date_unregistration > module_presentation_length,1,out-of-course timestamps; excluded from primary event target
+date_unregistration < date_registration,0,chronology check
+studentAssessment.date_submitted < 0,2057,is_banked=1: 1909; is_banked=0: 148
+studentAssessment.date_submitted > course length,85,is_banked=1: 0; is_banked=0: 85

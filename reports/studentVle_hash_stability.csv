@@ -1,0 +1,7 @@
+column,inferred_dtype_across_chunks,stable_source_representation,number_of_distinct_dtype_signatures
+code_module,str,str,1
+code_presentation,str,str,1
+id_student,int64,str,1
+id_site,int64,str,1
+date,int64,str,1
+sum_click,int64,str,1

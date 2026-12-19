@@ -1,0 +1,16 @@
+code_module,code_presentation,conflict_type,records
+BBB,2013J,date_unregistration present but final_result is not Withdrawn,3
+BBB,2014B,final_result is Withdrawn but date_unregistration is missing,1
+BBB,2014J,final_result is Withdrawn but date_unregistration is missing,13
+CCC,2014J,final_result is Withdrawn but date_unregistration is missing,28
+DDD,2013B,final_result is Withdrawn but date_unregistration is missing,1
+DDD,2013J,date_unregistration present but final_result is not Withdrawn,3
+DDD,2014B,final_result is Withdrawn but date_unregistration is missing,1
+DDD,2014J,final_result is Withdrawn but date_unregistration is missing,16
+EEE,2014J,final_result is Withdrawn but date_unregistration is missing,4
+FFF,2013J,date_unregistration present but final_result is not Withdrawn,3
+FFF,2013J,final_result is Withdrawn but date_unregistration is missing,1
+FFF,2014B,final_result is Withdrawn but date_unregistration is missing,1
+FFF,2014J,final_result is Withdrawn but date_unregistration is missing,24
+GGG,2013J,final_result is Withdrawn but date_unregistration is missing,1
+GGG,2014J,final_result is Withdrawn but date_unregistration is missing,2

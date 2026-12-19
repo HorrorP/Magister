@@ -1,0 +1,11 @@
+target,cutoff_week,cutoff_day_inclusive_history_end_exclusive,horizon_start_day_inclusive,horizon_end_day_exclusive,at_risk_at_cutoff,excluded_conflict,excluded_invalid_unregistration_date,excluded_missing_registration_date,not_registered_by_cutoff,withdrawn_before_cutoff,negative_unregistration_dates_excluded_before_cutoff,negative_unregistration_dates_excluded_as_invalid,negative_unregistration_dates_with_missing_registration,negative_unregistration_conflicts,excluded_for_incomplete_horizon,evaluable_records,events,prevalence,support_rule,silence_prior_activity_records,silence_prior_activity_events,silence_prior_activity_prevalence
+Official withdrawal,2,14,14,42,27969,102,1,45,57,4419,2641,0,35,2,0,27969,1090,0.038971718688548034,calendar,,,
+Silence (no recorded clicks),2,14,14,42,27969,102,1,45,57,4419,2641,0,35,2,0,27969,1967,0.07032786299116879,course calendar; cohort VLE max-date diagnostic only,25310.0,916.0,0.03619122876333465
+Official withdrawal,4,28,28,56,27435,102,1,45,16,4994,2641,0,35,2,0,27435,1021,0.037215236012392926,calendar,,,
+Silence (no recorded clicks),4,28,28,56,27435,102,1,45,16,4994,2641,0,35,2,0,27435,2530,0.09221796974667396,course calendar; cohort VLE max-date diagnostic only,26247.0,1723.0,0.06564559759210577
+Official withdrawal,6,42,42,70,26920,102,1,45,12,5513,2641,0,35,2,0,26920,952,0.03536404160475483,calendar,,,
+Silence (no recorded clicks),6,42,42,70,26920,102,1,45,12,5513,2641,0,35,2,0,26920,2976,0.11054977711738484,course calendar; cohort VLE max-date diagnostic only,26035.0,2301.0,0.08838102554253889
+Official withdrawal,8,56,56,84,26421,102,1,45,9,6015,2641,0,35,2,0,26421,799,0.03024109609780099,calendar,,,
+Silence (no recorded clicks),8,56,56,84,26421,102,1,45,9,6015,2641,0,35,2,0,26421,4148,0.15699632867794558,course calendar; cohort VLE max-date diagnostic only,25686.0,3507.0,0.13653352020555945
+Official withdrawal,12,84,84,112,25627,102,1,45,4,6814,2641,0,35,2,0,25627,792,0.030904904983025717,calendar,,,
+Silence (no recorded clicks),12,84,84,112,25627,102,1,45,4,6814,2641,0,35,2,0,25627,3989,0.15565614391071916,course calendar; cohort VLE max-date diagnostic only,25017.0,3424.0,0.13686693048726867

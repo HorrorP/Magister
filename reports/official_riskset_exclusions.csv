@@ -1,0 +1,6 @@
+cutoff_week,at_risk_at_cutoff,excluded_conflict,excluded_invalid_unregistration_date,excluded_missing_registration_date,not_registered_by_cutoff,withdrawn_before_cutoff,negative_unregistration_dates_excluded_before_cutoff,negative_unregistration_dates_excluded_as_invalid,negative_unregistration_dates_with_missing_registration,negative_unregistration_conflicts,excluded_for_incomplete_horizon
+2,27969,102,1,45,57,4419,2641,0,35,2,0
+4,27435,102,1,45,16,4994,2641,0,35,2,0
+6,26920,102,1,45,12,5513,2641,0,35,2,0
+8,26421,102,1,45,9,6015,2641,0,35,2,0
+12,25627,102,1,45,4,6814,2641,0,35,2,0

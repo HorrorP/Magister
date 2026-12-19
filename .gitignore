@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.pytest_cache/
+.streamlit/secrets.toml
+/notebooks/outputs/
+
+# Данные OULAD остаются локальными: исходные CSV превышают лимиты GitHub.
+/data/raw/
+/data/processed/
